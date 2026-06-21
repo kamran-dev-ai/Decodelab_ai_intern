@@ -1,6 +1,6 @@
 # DecodeLabs AI Internship
 
-**Intern:** Kamran Baloch  
+**Intern:** Ali
 **Program:** DecodeLabs Industrial Training Kit — Batch 2026  
 **Track:** Artificial Intelligence (Week 1 → Week 4)
 
@@ -13,7 +13,7 @@ Each task lives in its own folder with source code and a dedicated README.
 ```
 DecodeLabs AI Internship/
 │
-├── README.md                         <- you are here (master overview)
+├── README.md                        
 │
 ├── Task 1 - Rule-Based Chatbot/
 │   ├── chatbot.py
@@ -100,4 +100,4 @@ Tasks 1 and 3 run on a standard Python install with no extra packages.
 | 3 | Recommendation Logic | Similarity matching, content-based filtering |
 | 4 | Computer Vision | OCR, deep-learning object detection |
 
-*Built as part of the DecodeLabs AI internship — www.decodelabs.tech*
+*Built as part of the DecodeLabs AI internship 
