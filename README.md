@@ -1,4 +1,4 @@
-# DecodeLabs AI Internship — Project Portfolio 🤖
+# DecodeLabs AI Internship
 
 **Intern:** Kamran Baloch  
 **Program:** DecodeLabs Industrial Training Kit — Batch 2026  
